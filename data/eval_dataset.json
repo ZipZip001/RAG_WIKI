@@ -1,0 +1,105 @@
+[
+  {
+    "question": "Đuôi ion hóa được tạo ra khi thiên thạch đi vào tầng nào của bầu khí quyển Trái Đất?",
+    "ground_truth": "Đuôi ion hóa này có thể tồn tại đến 1 phút sau khi nó được tạo ra. Những thiên thạch nhỏ, có kích thước từ cỡ hạt bụi đến hạt cát đi vào khí quyển Trái Đất thường xuyên, có thể là cứ sau một vài giây ở một khu vực nào đó, vì thế các đuôi ion hóa có thể tìm thấy trong tầng trên của khí quyển tương đối liên tục.",
+    "source_title": "Sao băng"
+  },
+  {
+    "question": "Sơn Tây có tồn tại dưới thời nhà nào trong số các lựa chọn sau?",
+    "ground_truth": "Sơn Tây tồn tại dưới thời nhà Nguyễn",
+    "source_title": "Sơn Tây (định hướng)"
+  },
+  {
+    "question": "Khi nào British Columbia sáp nhập với thuộc địa Vancouver?",
+    "ground_truth": "Vào giữa thế kỷ 19 phần đất phía bắc vĩ tuyến 49 rơi vào tay Đế quốc Anh và được chia ra làm hai thuộc địa: British Columbia (nằm trong lục địa) và Vancouver (nằm ngay trên đảo Vancouver). Đến năm 1866 hai thuộc địa này sáp nhập với nhau thành British Columbia.",
+    "source_title": "British Columbia"
+  },
+  {
+    "question": "Người Việt gọi lễ rước dâu bằng cái tên gì?",
+    "ground_truth": "Người Việt gọi lễ này là lễ cưới, hôn lễ.",
+    "source_title": "Lễ cưới"
+  },
+  {
+    "group": "Triết lý Phật giáo",
+    "question": "Sư Phật Âm thuộc phái nào trong Đại Tự của người Sinhala?",
+    "ground_truth": "Sư Phật Âm thuộc phái Phân biệt thuyết bộ (pi. Vibhajjavāda) dòng Đại Tự của người Sinhala.",
+    "source_title": "Phật Âm"
+  },
+  {
+    "question": "Ngô Chân Lưu sau khi tu đạo được ban danh hiệu gì?",
+    "ground_truth": "Ngô Chân Lưu sau khi tu đạo được ban danh hiệu Khuông Việt đại sư.",
+    "source_title": "Khuông Việt"
+  },
+  {
+    "question": "Cung thứ Gm gồm các nốt nhạc nào?",
+    "ground_truth": "Cung thứ Gm gồm các nốt nhạc Sol (G), Fa (F), Mi giáng (E), Rê (d), Đô (C), Si giáng (B), La (A) và Sol.",
+    "source_title": "Sol thứ"
+  },
+  {
+    "group": "Địa danh",
+    "question": "Thủ phủ của Khu tự trị dân tộc Choang Quảng Tây là gì?",
+    "ground_truth": "Thủ phủ của Khu tự trị dân tộc Choang Quảng Tây là Nam Ninh",
+    "source_title": "Nam Ninh"
+  },
+  {
+    "question": "Tỉnh Thái Bình có bao nhiêu con sông chảy qua?",
+    "ground_truth": "Tỉnh Thái Bình có bốn con sông chảy qua: phía bắc và đông bắc có sông Hóa dài 35 km, phía bắc và tây bắc có sông Luộc (phân lưu của sông Hồng) dài 53 km, phía tây và nam là đoạn hạ lưu của sông Hồng dài 67 km, sông Trà Lý (phân lưu cấp 1 của sông Hồng) chảy qua giữa tỉnh từ tây sang đông dài 65 km.",
+    "source_title": "Thái Bình"
+  },
+  {
+    "question": "Tên gọi khác của Gelugpa là gì?",
+    "ground_truth": "Gelugpa cũng được gọi là Phái mũ vàng.",
+    "source_title": "Cách-lỗ phái"
+  },
+  {
+    "question": "Người lập Bộ đội Bình Xuyên lấy tên gì đặt cho lực lượng này?",
+    "ground_truth": "Người lập bộ đội thường lấy tên của mình đặt cho lực lượng trong vùng, như bộ đội Bình Xuyên được đặt theo tên chữ trên bản đồ Sài Gòn - Chợ Lớn để chỉ vùng Hố Bần, còn gọi là Xóm Cỏ.",
+    "source_title": "Bộ đội Bình Xuyên"
+  },
+  {
+    "question": "Khi nào William Rufus trở thành quốc vương của Anh?",
+    "ground_truth": "William Rufus trở thành quốc vương của Anh vào năm 1087.",
+    "source_title": "9 tháng 9"
+  },
+  {
+    "question": "Ngày và nơi diễn ra lễ Tạ ơn đầu tiên được kiểm chứng là ở đâu?",
+    "ground_truth": "ngày nay, lễ Tạ ơn đầu tiên đã được kiểm chứng diễn ra vào ngày 8 tháng 9 năm 1565 tại khu vực ngày nay là Saint Augustine, Florida",
+    "source_title": "Lễ Tạ ơn"
+  },
+  {
+    "question": "Một ví dụ về sinh vật biến đổi gen có thể là gì?",
+    "ground_truth": "Có thể là các dòng lúa mỳ thương mại có gen bị biến đổi do tia điện từ (tia X) hoặc tia phóng xạ từ những năm 1950.",
+    "source_title": "Sinh vật biến đổi gen"
+  },
+  {
+    "question": "Một nguyên tử hay nhóm nguyên tử khi nào được gọi là cation?",
+    "ground_truth": "Khi nó mất một hay nhiều electron",
+    "source_title": "Ion"
+  },
+  {
+    "question": "Mục đích cơ bản của khoa học nói chung, hay vật lý nói riêng là gì?",
+    "ground_truth": "Mục đích cơ bản của khoa học nói chung, hay vật lý nói riêng là mô tả tự nhiên bởi hệ thống các định luật như vậy.",
+    "source_title": "Định luật vật lý"
+  },
+  {
+    "question": "Hồ Quý Ly đã làm gì để cải cách về hành chính, giáo dục khoa cử, kinh tế, quân sự?",
+    "ground_truth": "Hồ Quý Ly đã đề ra những cải cách về hành chính, giáo dục khoa cử, kinh tế, quân sự, trong đó bao gồm việc phát hành tiền giấy và đã chuyển kinh đô từ Thăng Long về Thanh Hóa.",
+    "source_title": "Hồ Quý Ly"
+  },
+  {
+    "question": "Tên gọi nào được sử dụng để chỉ bốn tâm thức cao thượng trong Phật giáo?",
+    "ground_truth": "Tứ vô lượng",
+    "source_title": "Tứ vô lượng"
+  },
+  {
+    "question": "Trung tướng trong Quân đội Nhân dân Việt Nam có bao nhiêu sao?",
+    "ground_truth": "Trung tướng trong Quân đội Nhân dân Việt Nam có 2 sao.",
+    "source_title": "Trung tướng"
+  },
+  {
+    "group": "g1",
+    "question": "Khoảng bao nhiêu km là khoảng cách từ New Zealand đến Úc?",
+    "ground_truth": "2.000",
+    "source_title": "New Zealand"
+  }
+]

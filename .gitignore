@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data nặng — tự build lại bằng run.ipynb
+data/vector_db/
+data/wikipedia_vi/
+data/knowledge-base/
+data/results_*.json
+
+# Secrets
+.env
+
+# Không push
+DOCUMENTATION.md
+eval.ipynb
+.claude/
